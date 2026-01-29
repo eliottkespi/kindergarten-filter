@@ -1,0 +1,9 @@
+assets/
+__pycache__/
+node_modules/
+.vscode/
+.env
+.wwebjs_*/
+.DS_Store
+tmp_media/
+.cache/
